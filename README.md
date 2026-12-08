@@ -1,0 +1,2 @@
+# latihan9
+baik
